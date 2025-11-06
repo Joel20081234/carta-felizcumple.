@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💖 Carta de Cumpleaños 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="envelope" id="envelope">
+      <h2>💌 Haz clic para abrir</h2>
+    </div>
+
+    <div class="question" id="question">
+      <h2>¿Soy tu primo favorito? 😏</h2>
+      <div class="buttons">
+        <button id="yesBtn">Sí 💖</button>
+        <button id="noBtn">No 😅</button>
+      </div>
+    </div>
+
+    <div class="no-response" id="noResponse">
+      <p>Está bien... pero quizá lo sea algún día 💔</p>
+      <button id="openCard2">Presiona aquí 💌</button>
+    </div>
+
+    <div class="card" id="card">
+      <h1>🎉 ¡Feliz Cumpleaños, Prima! 🎉</h1>
+      <div class="heart"></div>
+      <p>Que este día esté lleno de amor, alegría y momentos mágicos.  
+      Te quiero mucho 💕  
+      — Tu primo favorito 😎</p>
+      <audio id="fireworksSound" src="https://cdn.pixabay.com/download/audio/2021/09/02/audio_9c147e6b2a.mp3?filename=fireworks-01.mp3"></audio>
+    </div>
+  </div>
+
+  <canvas id="background"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
